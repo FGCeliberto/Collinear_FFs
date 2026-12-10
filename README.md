@@ -1,11 +1,11 @@
 # Collinear_FFs
-Collections of collinear fragmentation functions (FFs) given as LHPDF grids.
+Collections of collinear fragmentation functions (FFs) given as LHAPDF grids.
 
 
 Available FF families to date:
 
 1. NRFFx.y (NonRelativistic Fragmentation Functions)
-   
+
    NRFF1.0 (NLO, 2 sets, central value only, LDME uncertainties)
 
 
@@ -22,6 +22,8 @@ Available FF families to date:
 
    TQHL1.1 (NLO, 4 sets, central value only)
 
+   TQHL2.0 (NLO, 5 sets, F-MHOU + F-NPWF uncertainties, replica 0->8 = compact-direct, replica 9->17 = scalar-diquark)
+
 
 4. TQ4Qx.y (TetraQuarks with 4 heavy Quarks)
 
@@ -34,7 +36,7 @@ Available FF families to date:
 
 5. TQ4Qhfx.y (All-heavy Mixed-Flavor Tetraquarks)
 
-   TQ4Qhf1.0 (NLO, 1 set, F-MHOU + F-NPWF uncertainties, replica 0->8 = direct multicharm, replica 9->17 = diquark-like
+   TQ4Qhf1.0 (NLO, 1 set, F-MHOU + F-NPWF uncertainties, replica 0->8 = direct multicharm, replica 9->17 = diquark-like)
 
 
 6. PQ5Qx.y (PentaQuarks with 5 heavy Quarks)
